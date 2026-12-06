@@ -21,3 +21,13 @@ one finger moves the cursor, two fingers scroll, one-finger scrolling is blocked
   and the Launch at Login toggle fills it from the copy inside the app bundle.
 - `site/` is the static landing page for muse.chinmaysingh.me (Cloudflare Pages project `muse`,
   deployed with `make site-deploy`). Keep its claims in sync with `README.md`.
+
+## Skills
+
+Skills come from the home repo, never from this repo:
+`/Users/chinmay/.t3/projects/home/skills/` (rules in `/Users/chinmay/.t3/projects/home/.agents/rules/skills.md`).
+
+- Every home skill is already linked globally into `~/.claude/skills` and `~/.agents/skills`.
+- Project-only skills are listed in `skills.txt` (one name per line) and linked with
+  `/Users/chinmay/.t3/projects/home/scripts/link-skills.sh <this-repo>`. The links are git-ignored.
+- Never copy, create or edit a skill here. Change it in home and commit there.
